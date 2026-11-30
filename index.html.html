@@ -206,6 +206,34 @@
   .btn-fb .btn-icon { background: #1877F2; }
   .btn-fb:nth-child(4) { animation: floatIn 0.6s 0.54s cubic-bezier(0.22,1,0.36,1) both; }
 
+  /* Botón 5 — Mayoreo para spas y negocios */
+  .mayoreo-note {
+    margin: 2px 4px 0;
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--muted);
+    letter-spacing: 0.01em;
+    line-height: 1.45;
+    text-align: center;
+    animation: floatIn 0.6s 0.56s cubic-bezier(0.22,1,0.36,1) both;
+  }
+
+  .btn-mayoreo {
+    background: var(--white);
+    color: var(--text);
+    border: 1.5px solid var(--blush);
+    box-shadow: 0 2px 12px rgba(196, 133, 106, 0.14);
+    animation: floatIn 0.6s 0.62s cubic-bezier(0.22,1,0.36,1) both;
+  }
+  .btn-mayoreo .btn-icon { background: var(--rose); }
+  .btn-mayoreo .btn-arrow { opacity: 0.7; }
+  .btn-mayoreo .btn-label { line-height: 1.25; }
+
+  @media (max-width: 380px) {
+    .btn-mayoreo { padding: 14px 16px; }
+    .btn-mayoreo .btn-label { font-size: 0.82rem; }
+  }
+
   .footer-text {
     margin-top: 32px;
     font-size: 0.75rem;
@@ -286,6 +314,20 @@
         </svg>
       </span>
       <span class="btn-label">Ver Facebook</span>
+      <span class="btn-arrow">→</span>
+    </a>
+
+    <p class="mayoreo-note">¿Tienes spa, tienda o eres revendedora? Cotiza mayoreo</p>
+
+    <a class="btn btn-mayoreo" href="https://www.yazskinkare.com/mayoreo" target="_blank" rel="noopener">
+      <span class="btn-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 10l8-5 8 5"/>
+          <path d="M6 10v8h12v-8"/>
+          <path d="M10 18v-4h4v4"/>
+        </svg>
+      </span>
+      <span class="btn-label">Mayoreo para spas y negocios</span>
       <span class="btn-arrow">→</span>
     </a>
 
