@@ -173,7 +173,7 @@
     box-shadow: 0 2px 12px rgba(255, 209, 0, 0.12);
   }
   .btn-ml .btn-icon { background: #ffe600; }
-  .btn-ml:nth-child(1) { animation: floatIn 0.6s 0.3s cubic-bezier(0.22,1,0.36,1) both; }
+  .btn-ml:nth-child(4) { animation: floatIn 0.6s 0.5s cubic-bezier(0.22,1,0.36,1) both; }
 
   /* Botón 2 — Página web */
   .btn-web {
@@ -184,7 +184,7 @@
   }
   .btn-web .btn-icon { background: rgba(255,255,255,0.2); }
   .btn-web .btn-arrow { opacity: 0.7; }
-  .btn-web:nth-child(2) { animation: floatIn 0.6s 0.38s cubic-bezier(0.22,1,0.36,1) both; }
+  .btn-web:nth-child(5) { animation: floatIn 0.6s 0.56s cubic-bezier(0.22,1,0.36,1) both; }
 
   /* Botón 3 — WhatsApp */
   .btn-wa {
@@ -194,7 +194,7 @@
     box-shadow: 0 2px 12px rgba(37, 211, 102, 0.1);
   }
   .btn-wa .btn-icon { background: #25D366; }
-  .btn-wa:nth-child(3) { animation: floatIn 0.6s 0.46s cubic-bezier(0.22,1,0.36,1) both; }
+  .btn-wa:nth-child(6) { animation: floatIn 0.6s 0.62s cubic-bezier(0.22,1,0.36,1) both; }
 
   /* Botón 4 — Facebook */
   .btn-fb {
@@ -204,7 +204,7 @@
     box-shadow: 0 2px 12px rgba(66, 103, 178, 0.1);
   }
   .btn-fb .btn-icon { background: #1877F2; }
-  .btn-fb:nth-child(4) { animation: floatIn 0.6s 0.54s cubic-bezier(0.22,1,0.36,1) both; }
+  .btn-fb:nth-child(7) { animation: floatIn 0.6s 0.68s cubic-bezier(0.22,1,0.36,1) both; }
 
   /* Botón 5 — Mayoreo para spas y negocios */
   .mayoreo-note {
@@ -215,7 +215,7 @@
     letter-spacing: 0.01em;
     line-height: 1.45;
     text-align: center;
-    animation: floatIn 0.6s 0.56s cubic-bezier(0.22,1,0.36,1) both;
+    animation: floatIn 0.6s 0.36s cubic-bezier(0.22,1,0.36,1) both;
   }
 
   .btn-mayoreo {
@@ -223,7 +223,7 @@
     color: var(--text);
     border: 1.5px solid var(--blush);
     box-shadow: 0 2px 12px rgba(196, 133, 106, 0.14);
-    animation: floatIn 0.6s 0.62s cubic-bezier(0.22,1,0.36,1) both;
+    animation: floatIn 0.6s 0.42s cubic-bezier(0.22,1,0.36,1) both;
   }
   .btn-mayoreo .btn-icon { background: var(--rose); }
   .btn-mayoreo .btn-arrow { opacity: 0.7; }
@@ -232,6 +232,23 @@
   @media (max-width: 380px) {
     .btn-mayoreo { padding: 14px 16px; }
     .btn-mayoreo .btn-label { font-size: 0.82rem; }
+  }
+
+  /* Botón — Tienda YAZSKIN */
+  .btn-tienda {
+    background: var(--white);
+    color: var(--text);
+    border: 1.5px solid var(--blush);
+    box-shadow: 0 2px 12px rgba(196, 133, 106, 0.14);
+    animation: floatIn 0.6s 0.3s cubic-bezier(0.22,1,0.36,1) both;
+  }
+  .btn-tienda .btn-icon { background: var(--rose); }
+  .btn-tienda .btn-arrow { opacity: 0.7; }
+  .btn-tienda .btn-label { line-height: 1.25; }
+
+  @media (max-width: 380px) {
+    .btn-tienda { padding: 14px 16px; }
+    .btn-tienda .btn-label { font-size: 0.82rem; }
   }
 
   .footer-text {
@@ -274,6 +291,32 @@
 
   <div class="buttons">
 
+    <a class="btn btn-tienda" href="https://yazskin.com" target="_blank" rel="noopener">
+      <span class="btn-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 8h12l-1.2 12H7.2L6 8z"/>
+          <path d="M9 8V7a3 3 0 0 1 6 0v1"/>
+        </svg>
+      </span>
+      <span class="btn-label">Tienda YAZSKIN</span>
+      <span class="btn-arrow">→</span>
+    </a>
+
+
+    <p class="mayoreo-note">¿Tienes spa, tienda o eres revendedora? Cotiza mayoreo</p>
+
+    <a class="btn btn-mayoreo" href="https://mayoreo.yazskin.com" target="_blank" rel="noopener">
+      <span class="btn-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 10l8-5 8 5"/>
+          <path d="M6 10v8h12v-8"/>
+          <path d="M10 18v-4h4v4"/>
+        </svg>
+      </span>
+      <span class="btn-label">Mayoreo YAZSKIN</span>
+      <span class="btn-arrow">→</span>
+    </a>
+
     <a class="btn btn-ml" href="https://www.mercadolibre.com.mx/pagina/yazskin#from=share_eshop" target="_blank" rel="noopener">
       <span class="btn-icon">
         <!-- ML logo simplificado -->
@@ -314,20 +357,6 @@
         </svg>
       </span>
       <span class="btn-label">Ver Facebook</span>
-      <span class="btn-arrow">→</span>
-    </a>
-
-    <p class="mayoreo-note">¿Tienes spa, tienda o eres revendedora? Cotiza mayoreo</p>
-
-    <a class="btn btn-mayoreo" href="https://mayoreo.yazskin.com" target="_blank" rel="noopener">
-      <span class="btn-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 10l8-5 8 5"/>
-          <path d="M6 10v8h12v-8"/>
-          <path d="M10 18v-4h4v4"/>
-        </svg>
-      </span>
-      <span class="btn-label">Mayoreo YAZSKIN</span>
       <span class="btn-arrow">→</span>
     </a>
 
